@@ -8,5 +8,6 @@
       "package-name": "Github-Actions",
       "changelog-path": "CHANGELOG.md"
     }
-  }
+  },
+  "bootstrap-sha": "da62e5ec9ffbf325f42ef15580a46ee0ea1b2371"
 }
